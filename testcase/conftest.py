@@ -13,3 +13,8 @@ def locators():
     if not isinstance(data,dict):
         raise ValueError("yaml里面不是字典")
     return data
+    
+@pytest.fixture(scope="session")
+def finder():
+    f = Finder()
+    return f
